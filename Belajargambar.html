@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Website Pertamaku</title>
+</head>
+
+<body style="text-align:center; background-color:lightblue; margin-top:100px;">
+
+    <h1 style="color:darkblue;">YANG BACA BOTII! 😂</h1>
+
+    <p style="color:green; font-size:20px;">
+        JANGAN DIBUKA NANTI SUKA, BAHAYA NI ORANG SUKA TANTRUM.
+    </p>
+
+    <!-- Gambar -->
+    <img id="gambar"
+         src="IMG_20260725_100336228_BURST0018.jpg"
+         width="250"
+         style="display:none; margin:auto;">
+
+    <!-- Pesan -->
+    <p id="pesan"
+       style="display:none; color:red; font-size:22px; font-weight:bold;">
+       😂 WKWKWK! Makasih udah kepo. Semoga harimu menyenangkan!
+       awas suka soalnya abg ini ada peletnya😆
+    </p>
+
+    <!-- Audio -->
+    <audio id="suara">
+        <source src="/ennismore-goofy-ahh-car-horn-200870.mp3" type="audio/mpeg">
+        Browser kamu tidak mendukung audio.
+    </audio>
+
+    <br>
+
+    <button id="tombol"
+        onclick="toggleGambar()"
+        style="background-color:blue; color:white; padding:10px 20px; border:none; border-radius:10px; font-size:18px;">
+        Tampilkan Gambar
+    </button>
+
+    <script>
+        function toggleGambar() {
+            var gambar = document.getElementById("gambar");
+            var tombol = document.getElementById("tombol");
+            var pesan = document.getElementById("pesan");
+            var suara = document.getElementById("suara");
+
+            if (gambar.style.display === "none") {
+                gambar.style.display = "block";
+                pesan.style.display = "block";
+                tombol.innerHTML = "Sembunyikan Gambar";
+                suara.play();
+            } else {
+                gambar.style.display = "none";
+                pesan.style.display = "none";
+                tombol.innerHTML = "Tampilkan Gambar";
+                suara.pause();
+                suara.currentTime = 0;
+            }
+        }
+    </script>
+
+</body>
+</html>
